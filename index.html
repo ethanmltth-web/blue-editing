@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Editing — a Mac video editor</title>
+  <meta name="description" content="Blue Editing is a native Mac app for cutting video, shaping the frame, laying titles, and exporting. Projects stay on your Mac.">
+  <meta property="og:title" content="Blue Editing">
+  <meta property="og:description" content="A native Mac video editor. The library, the timeline, the canvas, and the export.">
+  <meta property="og:image" content="assets/ocean.jpg">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,560&family=Outfit:wght@340;460;560&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top">
+      <img src="assets/icon.png" alt="" width="34" height="34">
+      <span>Blue</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a class="nav-download" href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Native Mac video editor</p>
+        <h1>A Mac editor for the whole cut.</h1>
+        <p class="lede">
+          Blue Editing opens on the water and waits. Click once, and your projects
+          are on the shelf. Open one, and the timeline, the canvas, and the sound
+          are already there. The app saves as you work, and the files stay on this Mac.
+        </p>
+        <div class="hero-actions">
+          <a class="download" href="downloads/BlueEditing-Mac.zip">
+            <span class="download-mark" aria-hidden="true"></span>
+            Download for Mac
+          </a>
+          <a class="text-link" href="#features">See how it works</a>
+        </div>
+        <p class="fine">Apple silicon · macOS 14 or later</p>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/ocean.jpg" alt="A person sitting at the end of a white pier over deep blue water.">
+        <figcaption>The first screen. It stays, with music, until you click.</figcaption>
+      </figure>
+    </section>
+
+    <section class="features" id="features">
+      <header class="section-head">
+        <p class="eyebrow">Inside the app</p>
+        <h2>Six parts of a cut, and how each one behaves.</h2>
+      </header>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="index">01</p>
+          <h3>A library that remembers</h3>
+          <p>
+            Every project lives on this Mac. The app writes it while you edit, and
+            it is on the shelf the next time you open Blue Editing. Rename a project
+            from the card, or from the title in the editor. Sort the shelf by when
+            you last worked, by name, by the day it was created, or by length.
+            Search if the shelf gets long.
+          </p>
+          <p>
+            Duplicate a project when you want a second version of the same cut.
+            Delete sends it to Recently Deleted for 30 days. The media files stay
+            where they are. Restore the project from that tab, or delete it forever.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <div class="shelf">
+            <div class="shelf-bar">
+              <span class="on">Projects</span>
+              <span>Recently Deleted</span>
+              <span class="sort">Last opened</span>
+            </div>
+            <div class="cards">
+              <div class="card new"><span>+</span>New project</div>
+              <div class="card">
+                <div class="poster ocean"></div>
+                <strong>Edit 1</strong>
+                <em>00:03:26</em>
+              </div>
+              <div class="card">
+                <div class="poster dusk"></div>
+                <strong>Untitled Project</strong>
+                <em>00:00:05</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-copy">
+          <p class="index">02</p>
+          <h3>A timeline you can pull</h3>
+          <p>
+            Video sits on the top lane. Overlays sit under it. Sound runs along the
+            bottom. Drag a clip to a new place on its lane. Press S, or use Split,
+            to cut at the playhead. Space plays and pauses.
+          </p>
+          <p>
+            Pull either end of a clip to shorten it. Video, overlay video, and audio
+            stop at the real start and the real end of the file. You cannot invent
+            frames that were never recorded. Photos and titles can run as long as
+            you need. Each video clip carries a filmstrip, so you can see the frames
+            you are holding.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <div class="timeline">
+            <div class="tl-head">
+              <span>Timeline</span>
+              <span class="chip">
+                <span>Changing speed</span>
+                <i></i>
+                <b>×</b>
+              </span>
+              <span class="ghost">Split</span>
+            </div>
+            <div class="ruler"><span>0:00</span><span>0:10</span><span>0:20</span><span>0:30</span></div>
+            <div class="lane"><i>V</i><div class="clip film" style="width:68%"><b></b><b></b><b></b><b></b><b></b></div></div>
+            <div class="lane"><i>O</i><div class="clip title" style="width:34%;margin-left:22%">Title</div></div>
+            <div class="lane"><i>A</i><div class="clip wave" style="width:74%"></div></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="index">03</p>
+          <h3>The picture moves on the canvas</h3>
+          <p>
+            Select a clip and the preview grows handles. With Scale, drag a handle
+            and the frame grows or shrinks from the center. Drag inside the picture
+            and it slides to a new place. Choose Rotate and the corner knob turns
+            it. Choose Crop and the same edges cut the frame instead of scaling it.
+          </p>
+          <p>
+            Video, titles, and overlay photos all take these tools. Right-click the
+            canvas to switch among Scale, Rotate, and Crop without leaving the picture.
+            A small banner names the tool, then fades.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <div class="canvas">
+            <div class="picture">
+              <span class="handle"></span>
+              <span class="handle br"></span>
+              <em>Scale</em>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-copy">
+          <p class="index">04</p>
+          <h3>Looks, speed, and a bar that waits</h3>
+          <p>
+            Change the speed. Reverse the clip. Drop on a filter. Adjust exposure,
+            contrast, saturation, temperature, and vignette the way a photo app would.
+            Fade the clip with opacity, or mask the frame.
+          </p>
+          <p>
+            A change that needs the preview to rebuild shows up in the middle of the
+            timeline header. The chip names the work, draws a bar, and keeps a cross.
+            It stays until the picture is smooth. The cross cancels that change and
+            puts the project back to the moment before it. Five chips fit in the
+            header. After that, a … button opens the rest.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <ul class="looks">
+            <li><span>Speed</span><b>1.40×</b></li>
+            <li><span>Exposure</span><i class="meter" style="--p:62%"></i></li>
+            <li><span>Contrast</span><i class="meter" style="--p:48%"></i></li>
+            <li><span>Saturation</span><i class="meter" style="--p:70%"></i></li>
+            <li><span>Vignette</span><i class="meter" style="--p:30%"></i></li>
+            <li class="work"><span>Applying filter</span><i class="meter live" style="--p:78%"></i></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="index">05</p>
+          <h3>Titles, overlays, and layers</h3>
+          <p>
+            Add a title and type it in the inspector. Drag a photo or a video onto
+            the overlay lane, or send it there from the media bin. Overlay photos
+            and titles can be lengthened. Overlay video stops at the end of its file,
+            the same rule as the main video.
+          </p>
+          <p>
+            The Layers list shows everything stacked at the playhead. Drag a row to
+            restack it. The top of the list is the front of the picture.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <ol class="layers">
+            <li><span class="swatch text"></span>Opening title<em>Front</em></li>
+            <li><span class="swatch photo"></span>Pier still</li>
+            <li><span class="swatch video"></span>Main video<em>Back</em></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <div class="feature-copy">
+          <p class="index">06</p>
+          <h3>Open, undo, export</h3>
+          <p>
+            The opening screen is the ocean photograph, with music that loops. It
+            does not fade until you click somewhere in the window. Then the picture
+            and the music leave together.
+          </p>
+          <p>
+            Space plays. S splits. ⌘S saves. ⌘Z steps backward. When the cut is
+            finished, export a video from the editor. A bar shows the export as it
+            writes the file.
+          </p>
+        </div>
+        <div class="feature-show" aria-hidden="true">
+          <div class="keys">
+            <div><kbd>Space</kbd><span>Play and pause</span></div>
+            <div><kbd>S</kbd><span>Split at the playhead</span></div>
+            <div><kbd>⌘S</kbd><span>Save now</span></div>
+            <div><kbd>⌘Z</kbd><span>Undo</span></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="download-band" id="download">
+      <img class="band-icon" src="assets/icon.png" alt="" width="88" height="88">
+      <p class="eyebrow">For Mac</p>
+      <h2>Take Blue Editing onto this Mac.</h2>
+      <p>
+        The button downloads a zip with the app inside. Unzip it, then open
+        Blue Editing. The first time, macOS may stop an app that is not from the
+        App Store. Right-click the app, choose Open, then Open again.
+      </p>
+      <a class="download" href="downloads/BlueEditing-Mac.zip">
+        <span class="download-mark" aria-hidden="true"></span>
+        Download for Mac
+      </a>
+      <p class="fine">Apple silicon · macOS 14 or later · version 1.0</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Blue Editing</span>
+    <a href="https://github.com/ethanmltth-web/blue-editing">GitHub</a>
+  </footer>
+</body>
+</html>
